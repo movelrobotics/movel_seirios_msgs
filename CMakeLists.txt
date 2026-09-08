@@ -91,6 +91,9 @@ add_message_files(
   Zones.msg
   UnvisitedPointsArray.msg
   MultipointProgress.msg
+  P2PActionEstimate.msg
+  P2PTaskEstimate.msg
+  P2PLegSummary.msg
 )
 
 ## Generate services in the 'srv' folder
@@ -142,6 +145,7 @@ add_service_files(
   MultipointPath.srv
   UniversalHandlerRunTask.srv
   GetTaskDurationEstimate.srv
+  GetP2PDurationEstimate.srv
   BackupConfig.srv
   RestoreConfig.srv
   SetFloat64.srv

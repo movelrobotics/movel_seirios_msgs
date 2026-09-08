@@ -1,0 +1,11 @@
+# Stateless dry-run duration estimate for a P2P (point-to-point / pick-and-place) task
+# list, served by /p2p_duration_estimator_server (p2p_duration_estimator node). Mirrors
+# GetTaskDurationEstimate.srv but also returns the per-action breakdown.
+
+movel_seirios_msgs/TaskList tasks
+geometry_msgs/Pose current_pose
+---
+bool success
+float32 estimate_secs          # -1.0 if estimation failed; see `message`
+movel_seirios_msgs/P2PActionEstimate[] actions
+string message
