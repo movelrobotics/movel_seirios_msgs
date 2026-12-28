@@ -94,6 +94,7 @@ add_message_files(
   P2PActionEstimate.msg
   P2PTaskEstimate.msg
   P2PLegSummary.msg
+  ErrorCodeReport.msg
 )
 
 ## Generate services in the 'srv' folder
